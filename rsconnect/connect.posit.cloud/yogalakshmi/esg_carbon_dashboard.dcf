@@ -1,0 +1,12 @@
+name: esg_carbon_dashboard
+title: ESG_CARBON_DASHBOARD
+username: yogalakshmi
+account: yogalakshmi
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 019f56e1-9707-01ad-e3e1-08c2bb680959
+bundleId:
+url: https://connect.posit.cloud/yogalakshmi/content/019f56e1-9707-01ad-e3e1-08c2bb680959
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
